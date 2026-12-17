@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="utf-8"> <!--languages-->
+        <meta name="author" content="eliz grace"> <!--name:content-->
+        <meta name="description of page" content="info of html">
+        <meta name="keywords" content="test, study">
+
+        <title>inf</title> <!--vkladka-->
+        <link rel="stylesheet" href="info.css"> <!--styles from css-->
+    </head>
+    <body>
+        <!--text-->
+        <h1>header1</h1> <!--6 headers-->
+        <h6>header6</h6>
+
+        <p>just text</p>
+        <p><b>jirniy</b><strong>jirniy</strong></p>
+        <p><em>kursiv</em><i>kursiv</i></p>
+        <p><del>zacherknutiy</del></p>
+        <p>just<small>smaller text</small></p> <!--big (doesn't work)-->
+
+        <p><sub>down</sub><br><hr><sup>up</sup></p> <!--br = enter, hr = horizont line-->
+        <abbr title="hypertext mark language">html</abbr>
+
+        <address>Moscow, Russia</address> <!--just kursiv-->
+
+        <pre>save
+    punctuation
+        .</pre> <!--monoshirniy-->
+        <code>let x = 0;</code> <!--monoshirniy-->
+
+        <!--list-->
+        <ol start="7" type="a"> <!--with numbers-->
+            <li>milk</li>
+            <li>potato</li>
+            <li>water</li>
+        </ol>
+
+        <ul type="circle"> <!--w/o numbers; square-->
+            <li>milk</li>
+            <li>potato</li>
+            <li>water</li>
+        </ul>
+
+        <!--атрибуты
+        title есть у почти всех тегов, подсказка при наведении
+        у одного тега может быть несколько атрибутов
+        id - identificator, only one
+        -->
+        <div>just text w/o otstupi (tag for css)</div>
+        <span>just text w/o otstupi and w/o enters (for css)</span>
+        
+        <!--ссылки-->
+        <a href="https://google.com" target="_self" title="press me">google</a><br> 
+        <a href="info2.html" target="_blank">second site</a>
+        <a name="bottomOfPage"></a><br>
+        <a href="mailto:elizsalnikova1003@gmail.com">mail</a>
+
+        <!--pictures-->
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT4g9uFk39GEWmkvLP4iK0XwM0M1MENursXV7DvkfF7kGWBglhdZNMRN8Cl&s=10" width="20%" height="200px" title="u love kyman" alt="sorry u cant see kyman now">
+        <img src="imgs/kyman.jpg" width="100px" height="50px">
+
+        <!--tables-->
+        <table width="500px"> <!--border="1" doesn't work-->
+            <thead> <!--header-->
+                <tr> <!--row-->
+                    <th>name</th> <!--jirniy-->
+                    <th>surname</th>
+                </tr>
+            </thead>
+            <tbody> <!--align="center" doesn't work-->
+                <tr>
+                    <td>eliz</td> <!--ne jirniy-->
+                    <td>salnikova</td>
+                </tr>
+                <tr>
+                    <td>eliz2</td>
+                    <td>salnikova</td>
+                </tr>
+                <tr>
+                    <td>eliz3</td>
+                    <td>salnikova</td>
+                </tr>
+            </tbody>
+            <tfoot> <!--down-->
+                <tr>
+                    <td>some</td>
+                    <td>body</td>
+                </tr>
+            </tfoot>
+        </table>
+
+        <!--forms-->
+        <form action="" method="post"> <!--action for backend, method "get" or "post" (usually post)-->
+            <label for="username">put ur name</label> <!--what to do in form, for to click the text and write in form-->
+            <input type="text" placeholder="put sth" value="sth" maxlenght="10" name="username" id="username">
+            <!--form itself, name for js, hidden - w/o form but can use, disabled - w form but cant use, readonly, on... - some function (onclick)-->
+
+            <input type="password">
+            <input type="email">
+            <input type="url">
+            <input type="color"> <!--not for every browser-->
+            <input type="date">
+            <input type="datetime"> <!--not for every browser-->
+            <input type="checkbox"> <!--galochka-->
+            <input type="radio" name="state"> <!--circle checkbox, same name to choose only one option-->
+            <input type="radio" name="state">
+            <input type="file"> <!--w backend only-->
+
+            <input type="button"> <!--w/o perezagruzka-->
+            <input type="submit" value="sends it"> <!--w perezagruzka-->
+            <input type="reset" value="cleans it">
+        </form>
+
+        <!--long text input-->
+        <form>
+            <textarea required>just text(value), required makes writing sth necessary</textarea>
+            <button type="reset">ready</button>
+        </form>
+
+        <!--choose/select from list-->
+        <form>
+            <select multiple size="2"> <!--to choose many-->
+                <option disabled selected>nothing</option>
+                <option>bmw</option>
+                <option>audi</option>
+                <option>mercedes</option>
+            </select>
+        </form>
+
+        <!--special tags for html5-->
+        <header>shapka</header>
+        <main>osnovnaya chast saita</main>
+        <aside>bokovaya chast saita</aside>
+        <footer>snizu</footer>
+
+        <progress max="50" value="35">70%</progress> <!--zagruzka, inside for stupid disabled browsers-->
+        <details> <!--text inside-->
+            <summary>more info</summary>
+            some text
+        </details>
+
+        <!--can write js code right in tag script-->
+        <script src="info.js"></script> <!--styles and info from js file-->
+    </body>
+</html>

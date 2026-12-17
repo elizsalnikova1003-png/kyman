@@ -1,0 +1,83 @@
+/*selectors*/
+body { /*tag 4th priority*/
+    color:green;
+}
+.first-class { /*class 3d priority*/
+    color:cadetblue;
+}
+#first-id, div p b, div p i { /*id 2nd priority, vlozhennie*/
+    color:blueviolet;
+}
+
+/*psevdo classes and elements*/
+.secondclass {
+    color:darksalmon;
+    text-decoration:none;
+}
+.secondclass:hover { /*when user covers link w cursor*/
+    color:darkred;
+    text-decoration:underline;
+    text-decoration-color:burlywood;
+    cursor:pointer; /*url("") to make cursor a picture*/
+}
+.secondclass:active { /*when clicking*/
+    text-decoration:line-through;
+}
+.secondclass:visited {
+    color:gray;
+}
+input:focus { /*when cursor covers*/ /*enabled, required, disabled*/
+    color:cornflowerblue;
+}
+input {
+    color:aliceblue;
+    width:25%;
+}
+p.text:not(:empty) { 
+    color:darkslategrey;
+}
+#someid::after { /*cant choose w cursor on site, can use w classes*/
+    content:' (nah-ah girl)';
+    color:darkolivegreen;
+    text-decoration:underline;
+}
+p.text:empty::before { /*first-letter, first-line, first-of-type, last-of-type (type is p for example)*/
+    content:attr(title) /*any attribute*/
+}
+
+/*pictures in back*/
+body {
+    background-color:antiquewhite; /*hex system better, can use this tag w any element*/
+    color:black; /*elements like texts n buttons*/
+    background-image:url('imgs/kyman.jpg');
+    background-repeat:no-repeat;
+    background-position:right;
+}
+/*same*/
+body {
+    background:antiquewhite url('imgs/kyman.jpg') no-repeat right;
+    height:100vh;
+    /*background-size:cover; whole screen*/
+    background-attachment:fixed;
+}
+
+/*texts*/
+.thirdclass {
+    color:indianred;
+    text-align:justify; /*whole width of page*/
+    font-size:18px; /*instead of px can write em, 14px w/o font-size, 2em means 2*14=28*/
+    font-style:italic; /*kursiv*/
+    font-weight:bold; /*zhirny*/
+    font-family:serif; /*fonts.google.com - embed - import - copy - paste on the top of css code*/
+    text-transform:lowercase;
+    word-spacing:5px;
+    letter-spacing:-1px;
+    line-height:10px;
+}
+
+/*blocks*/
+#block {
+    background:indianred;
+    height:100px;
+    width:50%;
+}
