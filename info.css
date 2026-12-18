@@ -79,5 +79,7 @@ body {
 #block {
     background:indianred;
     height:100px;
-    width:50%;
+    width:30%;
+    border: 5px solid silver; /*dashed dotted double; border-bottom/left/right/top-style/color/width*/
+    border-radius: 15px 30%;
 }
