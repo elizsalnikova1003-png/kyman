@@ -76,10 +76,22 @@ body {
 }
 
 /*blocks*/
-#block {
+.block {
     background:indianred;
     height:100px;
     width:30%;
+
     border: 5px solid silver; /*dashed dotted double; border-bottom/left/right/top-style/color/width*/
     border-radius: 15px 30%;
+
+    opacity:0.5; /*prozrachnost 0-1*/
+
+    margin:20px; /*vneshnie otstupi, margin-top and so on*/
+    padding:40px; /*vnutr for text*/
+
+    display:block; /*string (inline) <-> block*/
+}
+* { /*everyth*/
+    margin:0;
+    padding:0;
 }
