@@ -78,7 +78,7 @@ body {
 /*blocks*/
 .block {
     background:indianred;
-    height:100px;
+    height:70px;
     width:30%;
 
     border: 5px solid silver; /*dashed dotted double; border-bottom/left/right/top-style/color/width*/
@@ -94,4 +94,73 @@ body {
 * { /*everyth*/
     margin:0;
     padding:0;
+}
+
+/*block positions*/
+.block1 {
+    width:200px;
+    height:200px;
+    margin:20px;
+    background:darkmagenta;
+}
+
+#firstdiv {
+    float:left;
+}
+
+#seconddiv {
+    float:left;
+    background:chartreuse;
+}
+
+#someshit {
+    position:absolute; /*fixed*/
+    background:tan;
+    color:black;
+    text-align:center;
+    width:50px;
+    height:50px;
+    line-height:50px;
+    border-radius:50%;
+    left:20px;
+    top:50px;
+}
+
+#header, #footer {
+    width:100%;
+    height:50px;
+    text-align:center;
+    border-bottom:4px solid silver;
+    background:#abc7e1;
+    color:rgb(70, 30, 50);
+    line-height:50px;
+    margin-bottom:50px;
+    float:left;
+}
+
+#main {
+    width:60%;
+    margin-left:5%;
+    background:dodgerblue;
+    border:0px solid silver;
+    padding:20px 2.5%;
+    float:left;
+}
+
+#aside {
+    width:20%;
+    padding:20px 2.5%;
+    border:0px solid silver;
+    background:lightblue;
+    float:left;
+    position:relative;
+    bottom:-10px;
+    left:-2px;
+}
+
+#footer {
+    margin-bottom:0;
+    margin-top:50px;
+    border-bottom:0;
+    border-top:4px solid silver;
 }
