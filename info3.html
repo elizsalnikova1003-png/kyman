@@ -7,8 +7,37 @@
     <body>
         <noscript>turn on js in ur browser TT</noscript>
         <h1>after midnight</h1>
+
         <button name="firstbutton" onclick="firstbutton(this)">my mama said</button> <!--works w every tag, ondblclick, onmouseover, onmouseout-->
         <input oninput="secondbutton(this)">
+
+        <p id="text" title="wearing that dress and red lipstick">shes in my head saying its not attractive</p>
+
+        <span class="bb">(this is what i like)</span>
+        <span class="bb">but bb i like flirting a lover by my side</span>
+        <span class="bb">cant be a good good girl even if i tried</span>
+
+        <form id="mainform" method="post">
+            <label for="name">name</label>
+            <input type="text" name="dataname" id="name">
+
+            <label for="password">password</label>
+            <input type="password" name="datapass" id="password">
+
+            <label for="repass">again password</label>
+            <input type="password" name="datarepass" id="repass"><br><br>
+
+            <span>gender</span>
+            <input type="radio" name="datamalefem" id="male" value="man">
+            <label for="male">men</label>
+            <input type="radio" name="datamalefem" id="female" value="woman">
+            <label for="fem">women</label><br><br>
+
+            <div id="error" slyle="color:red"></div>
+
+            <input type="submit" name="databutton" value="ready">
+        </form>
+
         <script src="info.js">
             //comment
             /*comm

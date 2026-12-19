@@ -113,3 +113,49 @@ function firstbutton(el) {
 function secondbutton(el) {
     console.log(el.value);
 }
+
+//html
+var textt = document.getElementById('text');
+console.log(textt.id); //text
+console.log(textt.title); //wearing that...
+textt.title = 'wearing that dress n red lipstick';
+
+textt.style.color = "blue";
+textt.style.backgroundColor = "red";
+textt.innerHTML = "this is what i wanted this is what i like<br>ive been a good good girl for a long time";
+//document.getElementById("*").style.color = ...
+
+//var spans = document.getElementsByTagName('span');
+var spans = document.getElementsByClassName('bb');
+for (var i = 0; i < spans.length; i++) {
+    console.log(spans[i].innerHTML);
+}
+
+document.getElementById('mainform').addEventListener('submit', checkform);
+function checkform(event) {
+    event.preventDefault(); //dont refresh page
+    var el = document.getElementById('mainform');
+    //var name = document.getElementById('name').value;
+    var name = el.dataname.value;
+    var pass = el.datapass.value;
+    var repass = el.datarepass.value;
+    var gender = el.datamalefem.value;
+
+    var err = "";
+    if (name == "" || pass == "" || gender == "") {
+        err = 'put sth u stupid';
+    } else if (name.length <= 1 || name.length > 10) {
+        err = 'put better name u stupid';
+    } else if (pass != repass) {
+        err = 'u r extremely stupid';
+    } else if (pass.split('&').length > 1) {
+        err = 'stupid.';
+    }
+
+    if (err != '') {
+        document.getElementById('error').innerHTML = err;
+    } else {
+        alert('ok ur not stupid');
+        window.location = 'info2.html';
+    }
+}
