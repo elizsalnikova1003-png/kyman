@@ -57,6 +57,13 @@ var matrix = [
 matrix[1][0] = 90;
 console.log(matrix[1][0]);
 
+arr = [5, 7, 8, 9];
+console.log(arr.join('~'));
+console.log(arr.sort()); 
+console.log(arr.reverse()); //naoborot
+var stroka = arr.reverse().join(', ');
+console.log(stroka.split(', ')) //split <-> join
+
 //while for
 for (var i = 0; i < 10; i++) {
     console.log(i);
@@ -159,3 +166,44 @@ function checkform(event) {
         window.location = 'info2.html';
     }
 }
+
+//timers
+var id = setInterval(newfunc, 1000); //function, milliseconds
+function newfunc() {
+    counter++;
+    console.log(counter);
+
+    if (counter == 3) {
+        clearInterval(id); //stop printing in console
+    }
+}
+//setInterval(function(){
+//text of function
+//}, 1000);
+
+setTimeout(function(){
+    console.log('works');
+}, 2000);
+
+//functions
+var date = new Date();
+console.log(date.getFullYear());
+console.log(date.getMonth() + 1); //starts w 0, getDate getHours getMinutes getSeconds
+date.setHours(23) //time for this site
+
+//classes and objects
+class Person {
+    constructor(name, age, happiness) {
+        this.name = name;
+        this.age = age;
+        this.happiness = happiness;
+    }
+
+    getinfo() { //function
+        console.log(this.name, this.age);
+    }
+}
+
+var alex = new Person('alex', 45, true);
+var nina = new Person('nina', 15, false);
+console.log(alex.age);
